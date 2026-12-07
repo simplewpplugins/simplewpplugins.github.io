@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://simplewpplugins.github.io/sitemap.xml
